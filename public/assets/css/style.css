@@ -1,0 +1,128 @@
+
+.centered { display:flex; justify-content:center; align-items:center; height:100vh; }
+.card { background:#1e293b; padding:30px; border-radius:10px; }
+input, button { padding:10px; margin-top:10px; width:100%; }
+.quiz-container { display:flex; }
+.question-nav button { margin:5px; }
+.timer { position:fixed; top:10px; right:10px; }
+.report-card { background:#1e293b; padding:15px; margin:10px; border-radius:8px; }
+/* ===== QUIZ LAYOUT ===== */
+
+/* ===== LAYOUT ===== */
+
+.quiz-layout {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+}
+
+/* ===== LEFT PANEL ===== */
+
+.question-nav {
+    position: sticky;
+    top: 80px;
+    width: 80px;
+    background: #020617;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.question-nav button {
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 8px 0;
+    background: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.question-nav button.active {
+    background: #2563eb;
+}
+
+/* ===== RIGHT PANEL ===== */
+
+.question-area {
+    flex: 1;
+}
+
+/* ===== QUESTION ===== */
+
+.single-question {
+    display: none;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.option {
+    display: block;
+    margin: 12px 0;
+}
+
+/* ===== NAV CONTROLS ===== */
+
+.nav-controls {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+}
+
+.nav-controls button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #334155;
+    color: white;
+}
+
+/* ===== SUBMIT ===== */
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #22c55e;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* ===== TIMER ===== */
+
+.timer {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    background: #020617;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+/* ===== GLOBAL ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+/* ===== TIMER (VISIBLE & FIXED) ===== */
+
+.timer {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    background: #020617;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 9999;
+    display: block; /* ENSURE VISIBILITY */
+}
