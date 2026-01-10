@@ -11,6 +11,8 @@ The flow goes like this. User opens it, enters email, quiz kicks off right away 
 Overall, its about correctness and clean structure, but the user experience matters too. I might be oversimplifying the navigation, though it stands out as key for not getting stuck.
 
 Structure:
+
+
 QuizPortal/
 ├── config/
 │   └── db.php
@@ -27,6 +29,7 @@ QuizPortal/
 ├── sql/
 │   └── schema.sql
 └── README.md
+
 
 
 I worked on this quiz system project, and one thing I focused on was security. Like, using prepared statements to stop SQL injection attacks, that seemed important right from the start. Output escaping helps with XSS too, so nothing gets injected there. Sessions track users without storing extra sensitive stuff, which keeps things clean. I did not want to hold onto data longer than needed.
